@@ -4,7 +4,7 @@
 
 Compare gold, silver, platinum and palladium prices against spot while you shop at [37 Canadian and US bullion stores](STORES.md).
 
-**Chrome and Firefox · Version 3.4.2**  
+**Chrome and Firefox · Version 3.4.3**  
 [Privacy policy](PRIVACY.md) · [Report a problem](https://github.com/799l7/OverSpot/issues) · [Buy me a coffee](https://buymeacoffee.com/799l7)
 
 ## Browser stores
@@ -15,8 +15,6 @@ Compare gold, silver, platinum and palladium prices against spot while you shop 
 | Firefox | [Firefox Add-ons](https://addons.mozilla.org/) | Coming soon |
 
 <!-- When each listing is published, replace its Coming soon cell with [Install OverSpot](the public listing URL). -->
-
-[Download the local builds](https://github.com/799l7/OverSpot/releases/tag/v3.4.2) and follow the [installation instructions](#install-version-342).
 
 <img src="popup.png" width="310" align="right" alt="OverSpot popup with premium thresholds, page limits and availability controls">
 
@@ -29,14 +27,9 @@ OverSpot displays a premium beside eligible prices. For example, if one troy oun
 3. Open the toolbar popup to adjust color thresholds, hide sold-out items or preorders, and combine listing pages.
 4. Choose **Open in tab** for dollar premiums, metal-specific thresholds, automatic refresh, per-store page limits and optional three-state sorting.
 
+**When OverSpot is off**, the list turns gray. You can still switch between Canada and the USA and open any store link.
+
 <br clear="both">
-
-## Install version 3.4.2
-
-Download the ZIP for your browser from [OverSpot 3.4.2](https://github.com/799l7/OverSpot/releases/tag/v3.4.2). The packages are unsigned local builds. GitHub’s automatic source archives contain this documentation.
-
-- **Chrome 120 or later** — Extract the Chrome ZIP into a permanent folder. Open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked** and select the folder containing `manifest.json`.
-- **Firefox 140 or later** — Extract the Firefox ZIP. Open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on** and select `manifest.json`. Firefox removes temporary add-ons when it restarts.
 
 ## Understanding the numbers
 

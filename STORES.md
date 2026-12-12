@@ -1,6 +1,6 @@
 # Supported stores
 
-OverSpot 3.4.2 supports 37 storefronts. Premium coverage, stock controls and page merging vary by listing.
+OverSpot 3.4.3 supports 37 storefronts. Premium coverage, stock controls and page merging vary by listing.
 
 ## Canada (26)
 
