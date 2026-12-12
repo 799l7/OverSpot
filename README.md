@@ -7,6 +7,17 @@ Compare gold, silver, platinum and palladium prices against spot while you shop 
 **Chrome and Firefox · Version 3.4.2**  
 [Privacy policy](PRIVACY.md) · [Report a problem](https://github.com/799l7/OverSpot/issues) · [Buy me a coffee](https://buymeacoffee.com/799l7)
 
+## Browser stores
+
+| Browser | Store homepage | OverSpot listing |
+| --- | --- | --- |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/) | Coming soon |
+| Firefox | [Firefox Add-ons](https://addons.mozilla.org/) | Coming soon |
+
+<!-- When each listing is published, replace its Coming soon cell with [Install OverSpot](the public listing URL). -->
+
+[Download the local builds](https://github.com/799l7/OverSpot/releases/tag/v3.4.2) and follow the [installation instructions](#install-version-342).
+
 <img src="popup.png" width="310" align="right" alt="OverSpot popup with premium thresholds, page limits and availability controls">
 
 ## How it works

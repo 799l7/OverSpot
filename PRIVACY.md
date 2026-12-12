@@ -4,6 +4,17 @@ Effective December 12, 2026 · Chrome and Firefox extension version 3.4.2
 
 OverSpot helps you compare bullion prices with metal spot prices on supported dealer websites.
 
+## Chrome Web Store and Firefox Add-ons
+
+This policy covers OverSpot for Google Chrome and Mozilla Firefox, whether installed from a store or loaded locally. Both versions use the same dealer data and market price services described below. OverSpot requires no account and does not send your dealer activity, product details or preferences to Google or Mozilla.
+
+Google and Mozilla operate their own stores. When you browse a listing, install or update an extension through a store, or leave a review, the platform handles that activity under its own privacy terms.
+
+- **[Chrome Web Store](https://chromewebstore.google.com/)** — [Google Privacy Policy](https://policies.google.com/privacy)
+- **[Firefox Add-ons](https://addons.mozilla.org/)** — [Mozilla Websites Privacy Notice](https://www.mozilla.org/en-US/privacy/websites/) and [Firefox Privacy Notice](https://www.mozilla.org/en-US/privacy/firefox/)
+
+You can disable or remove OverSpot in Chrome at `chrome://extensions` or in Firefox at `about:addons`. Each browser keeps its own OverSpot settings.
+
 ## What OverSpot uses
 
 - **Website content.** OverSpot reads product names, weights, prices, availability, links and listing controls to calculate premiums, sort and filter products, and combine pages.
