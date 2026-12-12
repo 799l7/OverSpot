@@ -35,7 +35,13 @@ OverSpot displays a premium beside eligible prices. For example, if one troy oun
 
 OverSpot uses [Gold API](https://gold-api.com/) for metal prices and the [Bank of Canada](https://www.bankofcanada.ca/) for USD/CAD conversion. Refresh quotes manually or choose a refresh interval in settings. Colors and sorting use percentage premiums even when you display dollars.
 
-Some listings lack a reliable weight, price or metal type. Others show a bulk price. Confirm the quantity, payment method, shipping, taxes and final price with the dealer. OverSpot is independent and has no affiliation with any dealer.
+Some listings lack a reliable weight, price or metal type. Others show a bulk price. Confirm the quantity, payment method, shipping, taxes and final price with the dealer.
+
+## Dealer affiliation and removal requests
+
+OverSpot is independent and has no affiliation with any dealer.
+
+Dealers may request removal of their website from OverSpot for justifiable cause. To submit a request, [open a GitHub issue](https://github.com/799l7/OverSpot/issues/new) and include the dealer’s name, website URL and reason for removal.
 
 ## Privacy and support
 
