@@ -9,8 +9,8 @@ Compare gold, silver, platinum and palladium prices against spot while you shop 
 
 ## Browser stores
 
-| Browser | Store homepage | OverSpot listing |
-| --- | --- | --- |
+| Browser | OverSpot link |
+| --- | --- |
 | Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/overspot/cipdjmilbpelmmaddllkgeeidodjenkb/) |
 | Firefox | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/overspot/) |
 
