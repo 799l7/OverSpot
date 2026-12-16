@@ -11,8 +11,8 @@ Compare gold, silver, platinum and palladium prices against spot while you shop 
 
 | Browser | Store homepage | OverSpot listing |
 | --- | --- | --- |
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/) | Coming soon |
-| Firefox | [Firefox Add-ons](https://addons.mozilla.org/) | Coming soon |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/overspot/cipdjmilbpelmmaddllkgeeidodjenkb/) |
+| Firefox | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/overspot/) |
 
 <!-- When each listing is published, replace its Coming soon cell with [Install OverSpot](the public listing URL). -->
 
