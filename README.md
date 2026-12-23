@@ -4,7 +4,7 @@
 
 Compare gold, silver, platinum and palladium prices against spot while you shop at [37 Canadian and US bullion stores](STORES.md).
 
-**Chrome and Firefox · Version 3.4.3**  
+**Chrome and Firefox · Version 3.5.1**  
 [Privacy policy](PRIVACY.md) · [Report a problem](https://github.com/799l7/OverSpot/issues) · [Buy me a coffee](https://buymeacoffee.com/799l7)
 
 ## Browser stores
@@ -13,8 +13,6 @@ Compare gold, silver, platinum and palladium prices against spot while you shop 
 | --- | --- |
 | Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/overspot/cipdjmilbpelmmaddllkgeeidodjenkb/) |
 | Firefox | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/overspot/) |
-
-<!-- When each listing is published, replace its Coming soon cell with [Install OverSpot](the public listing URL). -->
 
 <img src="popup.png" width="310" align="right" alt="OverSpot popup with premium thresholds, page limits and availability controls">
 
@@ -25,7 +23,7 @@ OverSpot displays a premium beside eligible prices. For example, if one troy oun
 1. Open a [supported store](STORES.md) and allow time for the first quotes to load.
 2. Choose **Sort by Premium** to see the lowest premiums first. Choose it again to restore the dealer's order.
 3. Open the toolbar popup to adjust color thresholds, hide sold-out items or preorders, and combine listing pages.
-4. Choose **Open in tab** for dollar premiums, metal-specific thresholds, automatic refresh, per-store page limits and optional three-state sorting.
+4. Choose **Settings** for dollar premiums, metal-specific thresholds, automatic refresh, per-store page limits and optional three-state sorting.
 
 **When OverSpot is off**, the list turns gray. You can still switch between Canada and the USA and open any store link.
 

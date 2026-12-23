@@ -1,6 +1,6 @@
 # OverSpot privacy policy
 
-Effective December 12, 2026 · Chrome and Firefox extension version 3.4.3
+Effective December 12, 2026 · Chrome and Firefox extension version 3.5.1
 
 OverSpot helps you compare bullion prices with metal spot prices on supported dealer websites.
 
