@@ -2,6 +2,10 @@
 
 # OverSpot
 
+<p align="center">
+  <img src="popup-3.5.1.png" width="310" alt="OverSpot popup with premium thresholds, page limits and availability controls">
+</p>
+
 Compare gold, silver, platinum and palladium prices against spot while you shop at [37 Canadian and US bullion stores](STORES.md).
 
 **Chrome and Firefox · Version 3.5.1**  
@@ -14,8 +18,6 @@ Compare gold, silver, platinum and palladium prices against spot while you shop 
 | Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/overspot/cipdjmilbpelmmaddllkgeeidodjenkb/) |
 | Firefox | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/overspot/) |
 
-<img src="popup-3.5.1.png" width="310" align="right" alt="OverSpot popup with premium thresholds, page limits and availability controls">
-
 ## How it works
 
 OverSpot displays a premium beside eligible prices. For example, if one troy ounce of silver is worth $40 at spot and a one-ounce coin costs $42, its premium is **+5%** or **+$2.00**.
@@ -26,8 +28,6 @@ OverSpot displays a premium beside eligible prices. For example, if one troy oun
 4. Choose **Settings** for dollar premiums, metal-specific thresholds, automatic refresh, per-store page limits and optional three-state sorting.
 
 **When OverSpot is off**, the list turns gray. You can still switch between Canada and the USA and open any store link.
-
-<br clear="both">
 
 ## Understanding the numbers
 
