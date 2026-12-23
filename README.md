@@ -14,7 +14,7 @@ Compare gold, silver, platinum and palladium prices against spot while you shop 
 | Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/overspot/cipdjmilbpelmmaddllkgeeidodjenkb/) |
 | Firefox | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/overspot/) |
 
-<img src="popup.png" width="310" align="right" alt="OverSpot popup with premium thresholds, page limits and availability controls">
+<img src="popup-3.5.1.png" width="310" align="right" alt="OverSpot popup with premium thresholds, page limits and availability controls">
 
 ## How it works
 
